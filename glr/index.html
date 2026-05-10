@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ГАЛЛЕРЕЯ</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Прелоадер -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-heart">
+            <svg viewBox="0 0 512 512">
+                <path d="M462.3 62.6C407.5 15.9 326 24.3 275.7 76.2L256 96.5l-19.7-20.3C186 24.3 104.5 15.9 49.7 62.6c-62.8 53.6-66.1 149.8-9.9 207.9l193.5 199.8c12.5 12.9 32.8 12.9 45.3 0l193.5-199.8c56.3-58.1 53-154.3-9.8-207.9z"/>
+            </svg>
+        </div>
+        <p>Загружаем воспоминания...</p>
+    </div>
+
+    <!-- Навигация -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">✨ Воспоминания</a>
+            <button class="nav-toggle" id="navToggle" aria-label="Меню">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#hero" class="nav-link active">Главная</a></li>
+                <li><a href="#timeline" class="nav-link">Хронология</a></li>
+                <li><a href="#gallery" class="nav-link">Галерея</a></li>
+                <li><a href="#moments" class="nav-link">Мгновения</a></li>
+                <li><a href="#letter" class="nav-link">Письмо</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Герой-секция -->
+    <section class="hero" id="hero">
+        <div class="hero-particles" id="particles"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="title-line">Наши</span>
+                <span class="title-line">Воспоминания</span>
+            </h1>
+            <p class="hero-subtitle">Каждый момент — это маленькая вечность</p>
+            <a href="#gallery" class="hero-btn">
+                <span>Открыть альбом</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M7 17l9.2-9.2M17 17V7H7"/>
+                </svg>
+            </a>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-mouse">
+                <div class="scroll-wheel"></div>
+            </div>
+            <span>Листай вниз</span>
+        </div>
+    </section>
+
+    <!-- Хронология -->
+    <section class="timeline" id="timeline">
+        <div class="section-header">
+            <h2 class="section-title">Наша история</h2>
+            <div class="title-decoration">
+                <span class="dot"></span>
+                <span class="line"></span>
+                <span class="dot"></span>
+            </div>
+            <p class="section-subtitle">Путешествие сквозь лучшие моменты</p>
+        </div>
+
+        <div class="timeline-container">
+            <div class="timeline-item left" data-year="2020">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card">
+                    <div class="card-image">
+                        <img src="images/vstrecha.jpg" alt="Наша встреча" loading="lazy">
+                        <div class="card-overlay"></div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Наша встреча</h3>
+                        <p>Тот самый день, когда наши пути пересеклись. Тот Новый год. Еще тогда я не знал, что ты изменишь мою жизнь!</p>
+                        <div class="card-tags">
+                            <span class="tag">💫 начало</span>
+                            <span class="tag">❄ зима</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="timeline-item right" data-year="2021">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card">
+                    <div class="card-image">
+                        <img src="images/image2.jpg" alt="Первое путешествие" loading="lazy">
+                        <div class="card-overlay"></div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Первое путешествие</h3>
+                        <p>Москва. Мы открывали мир вместе и понимали, как много у нас общего.</p>
+                        <div class="card-tags">
+                            <span class="tag">🏠 Москва</span>
+                            <span class="tag">✈️ путешествия</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="timeline-item left" data-year="2023">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card">
+                    <div class="card-image">
+                        <img src="images/image3.jpg" alt="Осень вместе" loading="lazy">
+                        <div class="card-overlay"></div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Отпуск вместе</h3>
+                        <p>Тёплые слова и ты рядом. Та зима стала самым уютным временем года благодаря тебе.</p>
+                        <div class="card-tags">
+                            <span class="tag">❄ зима</span>
+                            <span class="tag">☕ уют</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="timeline-item right" data-year="2025">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card">
+                    <div class="card-image">
+                        <img src="images/image4.jpg" alt="Новые мечты" loading="lazy">
+                        <div class="card-overlay"></div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Новые мечты</h3>
+                        <p>Строим планы, мечтаем о большом. Впереди только лучшее!</p>
+                        <div class="card-tags">
+                            <span class="tag">🌟 мечты</span>
+                            <span class="tag">💕 вместе</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Галерея -->
+    <section class="gallery" id="gallery">
+        <div class="section-header">
+            <h2 class="section-title">Фотоальбом</h2>
+            <div class="title-decoration">
+                <span class="dot"></span>
+                <span class="line"></span>
+                <span class="dot"></span>
+            </div>
+            <p class="section-subtitle">Нажми на фото, чтобы рассмотреть ближе</p>
+        </div>
+
+        <!-- Фильтры -->
+        <div class="gallery-filters">
+            <button class="filter-btn active" data-filter="all">Все</button>
+            <button class="filter-btn" data-filter="travel">🌍 Путешествия</button>
+            <button class="filter-btn" data-filter="moments">✨ Моменты</button>
+            <button class="filter-btn" data-filter="nature">🌿 Природа</button>
+            <button class="filter-btn" data-filter="together">💕 Вместе</button>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid">
+            <!-- Фото 1 (Видео) -->
+            <div class="gallery-item video-item" data-category="travel" data-type="video" data-video-src="images/video1.mp4">
+                <div class="gallery-photo">
+                    <video src="images/video1.mp4" muted loop playsinline poster="images/video1-thumb.jpg"></video>
+                    <div class="gallery-overlay">
+                        <div class="overlay-icon play-icon">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M8 5v14l11-7z"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-caption">
+                    <h4>Закат на побережье</h4>
+                    <p>Тот вечер...</p>
+                </div>
+            </div>
+
+            <!-- Фото 2 -->
+            <div class="gallery-item" data-category="moments" data-index="1">
+                <div class="gallery-photo">
+                    <img src="images/image5.jpg" alt="Счастливые моменты" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-caption">
+                    <h4>Счастливые мгновения</h4>
+                    <p>Смеяться до слёз — это про нас!</p>
+                </div>
+            </div>
+
+            <!-- Фото 3 -->
+            <div class="gallery-item" data-category="nature" data-index="2">
+                <div class="gallery-photo">
+                    <img src="images/image6.jpg" alt="Горная прогулка" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-caption">
+                    <h4>Водная прогулка</h4>
+                    <p>На вершине мира, на горном озере, где воздух чист и мысли ясны.</p>
+                </div>
+            </div>
+
+            <!-- Фото 4 -->
+            <div class="gallery-item" data-category="together" data-index="3">
+                <div class="gallery-photo">
+                    <img src="images/image7.jpg" alt="Руки вместе" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-caption">
+                    <h4>Держась за руки</h4>
+                    <p>Простое прикосновение, в котором целый мир.</p>
+                </div>
+            </div>
+
+            <!-- Фото 5 -->
+            <div class="gallery-item" data-category="travel" data-index="4">
+                <div class="gallery-photo">
+                    <img src="images/image8.jpg" alt="Озеро в горах" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-caption">
+                    <h4>Фото в горах</h4>
+                    <p>Тишина, в которой слышно только твое дыхание.</p>
+                </div>
+            </div>
+
+            <!-- Фото 6 -->
+            <div class="gallery-item" data-category="moments" data-index="5">
+                <div class="gallery-photo">
+                    <img src="images/image9.jpg" alt="Кофе утром" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-caption">
+                    <h4>Утренний ритуал</h4>
+                    <p>Наше утро всегда бывает немного "трудным", но любое утро с тобой - лучшее!</p>
+                </div>
+            </div>
+
+            <!-- Фото 7 -->
+            <div class="gallery-item" data-category="nature" data-index="6">
+                <div class="gallery-photo">
+                    <img src="images/image10.jpg" alt="Зелёные поля" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="overlay-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-caption">
+                    <h4>Бескрайняя природа</h4>
+                    <p>Где небо встречается с землёй, а я — с тобой.</p>
+                </div>
+            </div>
+
+            <!-- Фото 8 (Видео) -->
+            <div class="gallery-item video-item" data-category="moments" data-type="video" data-video-src="images/video2.mp4">
+                <div class="gallery-photo">
+                    <video src="images/video2.mp4" muted loop playsinline poster="images/video2-thumb.jpg"></video>
+                    <div class="gallery-overlay">
+                        <div class="overlay-icon play-icon">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M8 5v14l11-7z"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-caption">
+                    <h4>Тренировки вместе</h4>
+                    <p>Неважно какое настроение — с тобой всегда праздник!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Мгновения (карусель) -->
+    <section class="moments" id="moments">
+        <div class="section-header">
+            <h2 class="section-title">Мгновения счастья</h2>
+            <div class="title-decoration">
+                <span class="dot"></span>
+                <span class="line"></span>
+                <span class="dot"></span>
+            </div>
+        </div>
+
+        <div class="moments-carousel" id="momentsCarousel">
+            <!-- Кнопка НАЗАД -->
+            <button class="carousel-btn carousel-prev" id="carouselPrev">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M15 18l-6-6 6-6"/>
+                </svg>
+            </button>
+
+            <!-- Трек с карточками -->
+            <div class="carousel-track" id="carouselTrack">
+                <!-- Слайд 1 -->
+                <div class="carousel-slide">
+                    <div class="moment-card">
+                        <img src="images/image20.jpg" alt="Момент 1">
+                    </div>
+                </div>
+
+                <!-- Слайд 2 -->
+                <div class="carousel-slide">
+                    <div class="moment-card">
+                        <img src="images/image30.jpg" alt="Момент 2">
+                    </div>
+                </div>
+
+                <!-- Слайд 3 -->
+                <div class="carousel-slide">
+                    <div class="moment-card">
+                        <img src="images/image40.jpg" alt="Момент 3">
+                    </div>
+                </div>
+
+                <!-- Слайд 4 -->
+                <div class="carousel-slide">
+                    <div class="moment-card">
+                        <img src="images/image50.jpg" alt="Момент 4">
+                    </div>
+                </div>
+
+                <!-- Слайд 5 -->
+                <div class="carousel-slide">
+                    <div class="moment-card">
+                        <img src="images/image60.jpg" alt="Момент 5">
+                    </div>
+                </div>
+
+                <!-- Слайд 6 -->
+                <div class="carousel-slide">
+                    <div class="moment-card">
+                        <img src="images/image70.jpg" alt="Момент 6">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Кнопка ВПЕРЕД -->
+            <button class="carousel-btn carousel-next" id="carouselNext">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M9 18l6-6-6-6"/>
+                </svg>
+            </button>
+        </div>
+
+        <div class="carousel-dots" id="carouselDots"></div>
+    </section>
+
+    <!-- Письмо -->
+    <section class="letter" id="letter">
+        <div class="letter-container">
+            <div class="letter-paper">
+                <div class="letter-wax-seal">💌</div>
+                <h2 class="letter-title">Дорогой мой человек...</h2>
+                <div class="letter-text">
+                    <p>Я собрал здесь все наши лучшие моменты — каждый смех, каждый взгляд, каждое прикосновение. Это не просто фотографии, это наша история.</p>
+                    <p>Спасибо, тебе за все. Спасибо за каждый рассвет, который мы встретили вместе, и за каждый закат, который мы провожали, держась за руки.</p>
+                    <p>Пусть этот маленький уголок в интернете хранит наши воспоминания.</p>
+                    <p class="letter-signature">С любовью навсегда ♡</p>
+                </div>
+                <div class="letter-hearts">
+                    <span>♥</span>
+                    <span>♥</span>
+                    <span>♥</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Кнопка наверх -->
+    <button class="back-to-top" id="backToTop" aria-label="Наверх">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 15l-6-6-6 6"/>
+        </svg>
+    </button>
+
+    <!-- Модальное окно -->
+    <div class="modal" id="modal">
+        <div class="modal-backdrop" id="modalBackdrop"></div>
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M18 6L6 18M6 6l12 12"/>
+                </svg>
+            </button>
+            <button class="modal-nav modal-prev" id="modalPrev">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M15 18l-6-6 6-6"/>
+                </svg>
+            </button>
+            <div class="modal-image-wrapper">
+                <img src="" alt="" id="modalImage">
+            </div>
+            <button class="modal-nav modal-next" id="modalNext">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M9 18l6-6-6-6"/>
+                </svg>
+            </button>
+            <div class="modal-info">
+                <h3 id="modalTitle"></h3>
+                <p id="modalDescription"></p>
+                <span class="modal-date" id="modalDate"></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>Создано с ♡ для самых дорогих воспоминаний</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
